@@ -1,0 +1,131 @@
+body {
+    background: #222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu a {
+color: white;
+text-decoration: none;
+padding: 53x;
+margin: 20px;
+align-items: center;
+}
+
+.menu {
+color: #474444;
+
+}
+
+.menu ul {
+    background: gray;
+    height: 30px;
+    padding: 30px;
+    margin: 0px;
+}
+
+
+.documentals {
+color: white;
+overflow: hidden;
+clear: both;
+margin: 15px;
+}
+.cuerpo {
+background: white;
+width: 1080px;
+ margin: auto;
+}
+
+.documental {
+    width: auto;
+    height: auto;
+    float: left;
+    font-size: 22px;
+    margin: 20px;
+}
+
+.foto01 {
+    background-image:url(img/1982Koyaanisqatsi.jpg);
+}
+.foto02 {
+    background-image:url(img/2004YTuQueSabes.jpg);
+}
+.foto03 {
+    background-image:url(img/2005Earthlings.jpg);
+}
+
+.foto04 {
+    background-image:url(img/2007Helvetica.jpg);
+}
+
+.foto05 {
+    background-image:url(img/2007Sicko.jpg);
+}
+
+.foto06 {
+    background-image:url(img/2008Zeitgeist2.jpg);
+}
+
+.foto07 {
+    background-image:url(img/2009ArtAndCopy.jpg);
+}
+
+.foto08 {
+    background-image:url(img/2009Home.jpg);
+}
+
+.foto09 {
+    background-image:url(img/2009RipARemixManifesto.jpg);
+}
+
+.foto010 {
+    background-image:url(img/2010ComprarTirarComprar.jpg);
+}
+
+.foto011 {
+    background-image:url(img/2010InsideJob.jpg);
+}
+
+.foto012{
+    background-image:url(img/2010InsideJob.jpg);
+}
+
+.foto013{
+    background-image:url(img/2011LaDoctrinaDeShock.jpg);
+}
+.foto014{
+    background-image:url(img/2012SearchingForSugarMan.jpg);
+}
+
+.foto015{
+    background-image:url(img/2012TheActOfKilling.jpg);
+}
+
+.foto016{
+    background-image:url(img/2013ElEspirituDel45.jpg);
+}
+
+
+.documental .imatge {
+    width: 175px;
+    height: 260px;
+}
+
+.texto h1 {
+    color: #ccc;
+    font-size: 22px;
+}
+
+.texto p {
+display: inline-block;
+margin: 20px;
+text-align: center;
+color: #ccc;
+font-size: 11px;
+}
+
+.interesants {
+color: white;
+overflow: hidden;
+}
+
